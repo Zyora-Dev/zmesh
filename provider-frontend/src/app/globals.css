@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-montserrat: "Montserrat", sans-serif;
+  
+  /* Black & White Vercel-style palette */
+  --color-background: #000000;
+  --color-foreground: #fafafa;
+  --color-muted: #888888;
+  --color-border: #333333;
+  --color-card: #0a0a0a;
+  --color-card-hover: #171717;
+  --color-input: #0a0a0a;
+  --color-accent: #ffffff;
+  --color-accent-muted: #666666;
+  --color-success: #00d26a;
+  --color-warning: #f5a623;
+  --color-error: #ff4444;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-montserrat);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Input autofill fix */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #0a0a0a inset;
+  -webkit-text-fill-color: #fff;
+  caret-color: #fff;
+}

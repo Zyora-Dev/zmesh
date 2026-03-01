@@ -1,0 +1,23 @@
+[project]
+name = "zmesh-connector"
+version = "1.0.0"
+description = "ZMESH Connector Agent - Connect your GPU to the mesh"
+authors = [{name = "Zyora Labs", email = "zmesh@zyoralabs.com"}]
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.26.0",
+    "pystray>=0.19.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyinstaller>=6.0.0",
+]
+
+[project.scripts]
+zmesh-connector = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
